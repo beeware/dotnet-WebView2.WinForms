@@ -46,7 +46,7 @@ Source = "https://github.com/beeware/dotnet-WebView2.WinForms"
 # Extras used by developers *of* this library are pinned to specific versions to
 # ensure environment consistency.
 pre-commit = [
-    "pre-commit == 4.6.2",
+    "pre-commit == 4.7.0",
 ]
 
 setuptools-scm = [
@@ -54,7 +54,7 @@ setuptools-scm = [
 ]
 
 update = [
-    "httpx2 == 2.14.0",
+    "httpx2 == 2.16.2",
 ]
 
 dev = [
